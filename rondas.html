@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Million Dollar Secret | Ronda</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <!-- PORTADA -->
+        <header class="portada">
+            <h1>MILLION DOLLAR SECRET</h1>
+            <p>EL JUEGO COMIENZA AHORA</p>
+        </header>
+
+        <!-- TÍTULO -->
+        <h2 class="titulo-menu">
+            MENÚ DE LA RONDA
+        </h2>
+
+        <!-- BOTONES -->
+        <section class="menu">
+
+            <a href="misiones.html" class="opcion">
+                <span class="icono">✦</span>
+                <span>MISIONES</span>
+            </a>
+
+            <a href="sorteoEquipos.html" class="opcion">
+                <span class="icono">♛</span>
+                <span>SORTEO</span>
+            </a>
+
+            <a href="juego.html" class="opcion">
+                <span class="icono">◆</span>
+                <span>JUEGO</span>
+            </a>
+
+            <a href="salaTrofeos.html" class="opcion">
+            <span>🏆</span>
+             SALA DE TROFEOS
+            </a>
+
+            <a href="debate.html" class="opcion">
+                <span class="icono">◇</span>
+                <span>DEBATE</span>
+            </a>
+
+            <a href="votacion.html" class="opcion">
+                <span class="icono">⚖</span>
+                <span>CENA DE ELIMINACIÓN</span>
+            </a>
+
+        </section>
+
+        <footer>
+            UNA NOCHE · MUCHOS SECRETOS · UN MILLONARIO
+        </footer>
+
+    </main>
+
+<script src="js/progreso.js"></script>
+<script>
+    // Recuperar el número de ronda seleccionado
+    const parametros = new URLSearchParams(window.location.search);
+    const numeroRonda = parametros.get("ronda") || 1;
+
+    // Agregar el número de ronda a todos los botones del menú
+    document.querySelectorAll(".menu a").forEach(boton => {
+        const destino = new URL(boton.href);
+        destino.searchParams.set("ronda", numeroRonda);
+        boton.href = destino.href;
+    });
+</script>
+
+
+</body>
+</html>

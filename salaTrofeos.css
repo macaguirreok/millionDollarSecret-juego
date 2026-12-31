@@ -1,0 +1,330 @@
+
+/* =====================================
+   SALA DE LOS TROFEOS
+===================================== */
+
+.sala-trofeos {
+    text-align: center;
+}
+
+.subtitulo {
+    color: #d4af37;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* GALERÍA DE TROFEOS */
+
+.galeria-trofeos {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 35px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.trofeo-decorativo,
+.trofeo-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.trofeo-decorativo span {
+    font-size: 48px;
+    filter: grayscale(0.3);
+}
+
+.trofeo-principal span {
+    font-size: 95px;
+    filter: drop-shadow(0 0 15px rgba(212, 175, 55, 0.5));
+}
+
+.trofeo-decorativo p,
+.trofeo-principal p {
+    color: #d4af37;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+/* ESPACIOS DECORATIVOS */
+
+.espacios-trofeos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.espacio-trofeo {
+    min-height: 105px;
+    border: 1px dashed rgba(212, 175, 55, 0.45);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: rgba(212, 175, 55, 0.03);
+}
+
+.espacio-trofeo span {
+    color: #d4af37;
+    font-size: 25px;
+}
+
+.espacio-trofeo p {
+    color: #a99b72;
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+
+/* INTRODUCCIÓN */
+
+.introduccion-trofeos {
+    margin: 20px auto 35px;
+    max-width: 650px;
+}
+
+.introduccion-trofeos h2 {
+    color: #d4af37;
+    letter-spacing: 2px;
+    font-size: 22px;
+}
+
+.introduccion-trofeos p {
+    color: #c5c5c5;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* OPCIONES */
+
+.opciones-trofeos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 30px auto;
+}
+
+.opcion-trofeo {
+    background: linear-gradient(145deg, #202020, #111111);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    border-radius: 12px;
+    padding: 25px 15px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: inherit;
+}
+
+.opcion-trofeo:hover {
+    transform: translateY(-6px);
+    border-color: #f1d77a;
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.15);
+}
+
+.icono-opcion {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.opcion-trofeo h3 {
+    color: #d4af37;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.opcion-trofeo p {
+    font-size: 17px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.opcion-trofeo small {
+    color: #aaa;
+    line-height: 1.5;
+    display: block;
+    font-size: 11px;
+}
+
+/* PANELES */
+
+.panel-azar,
+.resultado-trofeo {
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #171717;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 12px;
+}
+
+.panel-azar h2,
+.resultado-trofeo h2 {
+    color: #d4af37;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+.instruccion-azar {
+    color: #bbb;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 15px 0 25px;
+}
+
+.panel-azar label {
+    display: block;
+    text-align: left;
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 20px 0 8px;
+}
+
+.panel-azar textarea,
+.panel-azar select {
+    width: 100%;
+    box-sizing: border-box;
+    background: #0e0e0e;
+    color: #fff;
+    border: 1px solid #665522;
+    border-radius: 7px;
+    padding: 13px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.panel-azar textarea:focus,
+.panel-azar select:focus {
+    border-color: #d4af37;
+}
+
+.panel-azar textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* BOTONES */
+
+.boton-sortear {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #d4af37, #f1d77a);
+    color: #171717;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-sortear:hover {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+
+.boton-secundario {
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: transparent;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.boton-secundario:hover {
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.mensaje-error {
+    color: #e58a8a;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* RESULTADO DEL SORTEO */
+
+.resultado-azar {
+    margin-top: 30px;
+    padding: 25px 15px;
+    border-top: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.resultado-azar > p {
+    color: #d4af37;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+#nombres-elegidos {
+    margin: 20px 0;
+}
+
+.nombre-elegido {
+    color: #f1d77a;
+    font-size: 26px;
+    font-weight: bold;
+    margin: 12px 0;
+    text-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+.felicitacion {
+    display: block;
+    color: #ccc;
+    font-size: 11px;
+    letter-spacing: 1px;
+    line-height: 1.6;
+}
+
+.resultado-icono {
+    display: block;
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 650px) {
+
+    .opciones-trofeos {
+        grid-template-columns: 1fr;
+    }
+
+    .espacios-trofeos {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-trofeos {
+        gap: 15px;
+    }
+
+    .trofeo-decorativo span {
+        font-size: 35px;
+    }
+
+    .trofeo-principal span {
+        font-size: 70px;
+    }
+
+    .panel-azar,
+    .resultado-trofeo {
+        padding: 20px 15px;
+    }
+}

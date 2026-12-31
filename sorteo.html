@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Million Dollar Secret | Sorteo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <!-- PORTADA -->
+        <header class="portada">
+            <h1>EL SORTEO ✨</h1>
+            <p>UNA IDENTIDAD · UN SECRETO</p>
+        </header>
+
+        <!-- CONFIGURACIÓN DEL SORTEO -->
+        <section id="configuracion" class="seccion-sorteo">
+
+            <h2>PREPARÁ EL SORTEO</h2>
+
+            <p class="descripcion">
+                Introducí la cantidad de participantes
+                y sus respectivos nombres.
+            </p>
+
+            <div class="campo-sorteo">
+
+                <label for="cantidad">
+                    CANTIDAD DE PARTICIPANTES
+                </label>
+
+                <input
+                    type="number"
+                    id="cantidad"
+                    min="2"
+                    max="11"
+                    placeholder="Ej: 10"
+                >
+
+            </div>
+
+            <div id="lista-nombres">
+
+                <!-- AQUÍ SE GENERARÁN LOS CAMPOS
+                     PARA INTRODUCIR LOS NOMBRES -->
+
+            </div>
+
+            <button id="btn-preparar" class="boton-dorado">
+                PREPARAR SORTEO
+            </button>
+
+        </section>
+
+
+        <!-- REVELACIÓN DE IDENTIDAD -->
+        <section id="revelacion" class="seccion-sorteo" hidden>
+
+            <p class="descripcion">
+                ENTREGÁ EL DISPOSITIVO AL PARTICIPANTE
+            </p>
+
+            <h2 id="nombre-participante">
+                PARTICIPANTE
+            </h2>
+
+            <button id="btn-revelar" class="boton-dorado">
+                DESCUBRIR MI IDENTIDAD
+            </button>
+
+            <div id="resultado" hidden>
+
+                <h1 id="rol-revelado"></h1>
+
+                <p id="mensaje-secreto">
+                    Tu identidad debe permanecer en secreto.
+                </p>
+
+                <button id="btn-siguiente" class="boton-dorado">
+                    SIGUIENTE PARTICIPANTE
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL DEL SORTEO -->
+        
+<section id="final-sorteo" class="seccion-sorteo" hidden>
+
+    <h2>EL SORTEO HA TERMINADO</h2>
+
+    <p>
+        Todos los participantes ya conocen su identidad.
+        ¡Que comience el juego!
+    </p>
+
+    <a href="panel.html" class="boton-comenzar">
+        <span>✦</span>
+        IR AL PANEL DEL JUEGO
+        <span>✦</span>
+    </a>
+
+</section>
+
+
+        <footer class="pie">
+            MILLION DOLLAR SECRET · AÑO NUEVO
+        </footer>
+
+    </main>
+
+    <script src="/js/sorteo.js"></script>
+</body>
+</html>

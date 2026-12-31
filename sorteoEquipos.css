@@ -1,0 +1,330 @@
+
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #292016 0%, #101010 55%);
+    color: #f5e6bd;
+    font-family: Georgia, serif;
+    padding: 30px 15px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* =========================
+   PORTADA
+========================= */
+
+.portada {
+    min-height: 170px;
+    padding: 35px 20px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #20190f, #3a2b17, #17120c);
+    border: 1px solid #8b6930;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px #00000080;
+}
+
+.portada h1 {
+    color: #e8cc89;
+    font-size: clamp(24px, 5vw, 42px);
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 10px #b99a5560;
+}
+
+.portada p {
+    color: #b99a55;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+/* =========================
+   SECCIONES DEL SORTEO
+========================= */
+
+.seccion-sorteo {
+    width: 100%;
+    padding: 35px 25px;
+    margin-bottom: 25px;
+    text-align: center;
+    background: linear-gradient(145deg, #1d1a15, #151515);
+    border: 1px solid #70521f;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px #00000070;
+}
+
+.seccion-sorteo[hidden] {
+    display: none;
+}
+
+.seccion-sorteo h2 {
+    color: #e8cc89;
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    color: #c5b58e;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   CAMPO DE CANTIDAD
+========================= */
+
+.campo-sorteo {
+    max-width: 400px;
+    margin: 0 auto 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.campo-sorteo label {
+    color: #b99a55;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.campo-sorteo input {
+    width: 100%;
+    padding: 13px;
+    background: #101010;
+    border: 1px solid #8b6930;
+    border-radius: 6px;
+    color: #f5e6bd;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+}
+
+.campo-sorteo input:focus,
+.campo-nombre:focus {
+    border-color: #e8cc89;
+    box-shadow: 0 0 8px #b99a5540;
+}
+
+/* =========================
+   NOMBRES
+========================= */
+
+#lista-nombres {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.campo-nombre {
+    width: 100%;
+    padding: 13px;
+    background: #101010;
+    border: 1px solid #70521f;
+    border-radius: 6px;
+    color: #f5e6bd;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo-nombre::placeholder {
+    color: #806b42;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.boton-dorado,
+.boton-comenzar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 390px;
+    min-height: 65px;
+    margin: 20px auto 0;
+    padding: 15px 20px;
+    background: linear-gradient(
+        110deg,
+        #8b6930,
+        #f5e6bd,
+        #c5a45e,
+        #8b6930
+    );
+    border: 1px solid #f5e6bd;
+    border-radius: 8px;
+    color: #21190e;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #00000080;
+    transition: all 0.3s ease;
+}
+
+.boton-dorado:hover,
+.boton-comenzar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #b99a5560;
+    background: linear-gradient(
+        110deg,
+        #c5a45e,
+        #fff1c9,
+        #e8cc89,
+        #c5a45e
+    );
+}
+
+.boton-dorado:active,
+.boton-comenzar:active {
+    transform: translateY(1px);
+}
+
+/* =========================
+   REVELACIÓN DEL EQUIPO
+========================= */
+
+#nombre-participante {
+    color: #f5e6bd;
+    font-size: 30px;
+    margin: 25px 0;
+}
+
+.etiqueta-equipo {
+    color: #b99a55;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin: 25px 0 15px;
+}
+
+#equipo-revelado {
+    color: #e8cc89;
+    font-size: clamp(27px, 6vw, 43px);
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin: 20px 0;
+    text-shadow: 0 0 18px #b99a5570;
+}
+
+#mensaje-secreto {
+    max-width: 450px;
+    margin: 20px auto;
+    color: #c5b58e;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================
+   FINAL
+========================= */
+
+#final-sorteo p {
+    color: #c5b58e;
+    line-height: 1.8;
+    margin: 15px auto;
+    max-width: 550px;
+}
+
+.boton-comenzar {
+    flex-direction: column;
+    gap: 8px;
+    min-height: 85px;
+    font-size: 15px;
+}
+
+.boton-comenzar span {
+    display: none;
+}
+
+.boton-comenzar::after {
+    content: "QUE COMIENCE LA COMPETENCIA  →";
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: normal;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.pie {
+    padding: 20px 10px;
+    color: #806b42;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 550px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .portada {
+        min-height: 145px;
+        padding: 25px 12px;
+    }
+
+    .portada p {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .seccion-sorteo {
+        padding: 25px 15px;
+    }
+
+    .seccion-sorteo h2 {
+        font-size: 20px;
+    }
+
+    #lista-nombres {
+        grid-template-columns: 1fr;
+    }
+
+    #nombre-participante {
+        font-size: 25px;
+    }
+
+    .boton-dorado {
+        font-size: 12px;
+    }
+
+    .pie {
+        line-height: 1.8;
+    }
+}

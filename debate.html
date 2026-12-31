@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Million Dollar Secret | Debate</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor pagina-interna">
+
+        <header class="encabezado-interno">
+            <h1>MILLION DOLLAR SECRET</h1>
+            <p>EL DEBATE DE LA RONDA</p>
+        </header>
+
+        <section class="contenido-interno">
+
+            <div class="encabezado-debate">
+                <p class="numero-ronda" id="numero-ronda"></p>
+                <h2 id="titulo-debate"></h2>
+            </div>
+
+            <div class="texto-debate" id="contenido-debate"></div>
+
+            <!-- CONTADOR -->
+            <section class="panel-contador" id="panel-contador">
+
+                <p class="titulo-contador">TIEMPO DE DEBATE</p>
+
+                <div id="reloj" class="reloj">10:00</div>
+
+                <div class="controles-contador">
+                    <button id="iniciar-contador" class="boton-contador">
+                        INICIAR
+                    </button>
+
+                    <button id="pausar-contador" class="boton-contador secundario">
+                        PAUSAR
+                    </button>
+
+                    <button id="reiniciar-contador" class="boton-contador secundario">
+                        REINICIAR
+                    </button>
+                </div>
+
+                <p id="estado-contador" class="estado-contador">
+                    Listos para comenzar.
+                </p>
+
+            </section>
+
+        </section>
+
+        <a href="panel.html" class="boton-volver">
+            VOLVER AL INICIO
+        </a>
+
+        <footer class="pie">
+            UNA NOCHE · OCHO RONDAS · UN MILLONARIO
+        </footer>
+
+    </main>
+
+    <script src="js/debate.js"></script>
+
+</body>
+</html>

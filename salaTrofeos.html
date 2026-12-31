@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Million Dollar Secret | Sala de Trofeos</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="salaTrofeos.css">
+</head>
+
+<body>
+
+    <main class="contenedor sala-trofeos">
+
+        <header class="encabezado-interno">
+            <p class="subtitulo">EL RECONOCIMIENTO ESPERA</p>
+            <h1>SALA DE TROFEOS</h1>
+            <p>SOLO LOS MEJORES LLEGAN HASTA ACÁ</p>
+        </header>
+
+        <!-- DECORACIÓN DE TROFEOS -->
+        <section class="galeria-trofeos">
+
+            <div class="trofeo-decorativo">
+                <span>🏆</span>
+                <p>LA GLORIA</p>
+            </div>
+
+            <div class="trofeo-principal">
+                <span>🏆</span>
+                <p>HALL OF FAME</p>
+            </div>
+
+            <div class="trofeo-decorativo">
+                <span>🥇</span>
+                <p>EL HONOR</p>
+            </div>
+
+        </section>
+
+        <!-- ESPACIOS PARA UNA NOTA -->
+        <section class="espacios-trofeos">
+            <span class="icono-nota"></span>
+    <p>
+        <strong>NOTA:</strong> Una vez elegidos quienes pasan a la Sala de Trofeos,
+        los demás participantes deberán regresar al salón.
+    </p>
+        </section>
+
+        <!-- AYUDA PARA EL ANFITRIÓN -->
+<section class="ayuda-anfitrion">
+
+    <button class="boton-ayuda" id="boton-ayuda-pistas" type="button">
+        🔎 ¿CÓMO CREAR UNA PISTA?
+    </button>
+
+    <div class="contenido-ayuda" id="contenido-ayuda-pistas" hidden>
+
+        <h3>ANFITRIÓN: ¿CÓMO CREAR UNA PISTA?</h3>
+
+        <p>
+            Las pistas deben generar sospechas, confundir y permitir que
+            los participantes formulen teorías sobre quién podría ser
+            el millonario.
+        </p>
+
+        <p>
+            <strong>Regla fundamental:</strong> cada pista debe incriminar
+            al menos a tres personas. Si quedan cinco participantes,
+            la pista debe incriminar al menos a dos.
+        </p>
+
+        <p>Algunas ideas para crear pistas:</p>
+
+        <ul>
+            <li><strong>Características:</strong> el millonario tiene el pelo oscuro.</li>
+            <li><strong>Gustos:</strong> al millonario le gusta viajar.</li>
+            <li><strong>Personalidad:</strong> el millonario es una persona competitiva.</li>
+            <li><strong>Hábitos:</strong> el millonario suele tomar café.</li>
+            <li><strong>Experiencias:</strong> el millonario alguna vez vivió fuera de su ciudad.</li>
+            <li><strong>Relaciones:</strong> el millonario tiene más de un hermano.</li>
+        </ul>
+
+        <p>
+            <strong>¡Cuidado!</strong> Antes de utilizar una pista,
+            comprobá que cumpla con la cantidad mínima de personas
+            incriminadas. No debe señalar directamente al millonario
+            ni permitir identificarlo con demasiada facilidad.
+        </p>
+
+        <p>
+            El objetivo es que todos puedan sospechar de más de una persona
+            y que el misterio continúe hasta el final.
+        </p>
+
+    </div>
+</section>
+
+<script>
+    const botonAyudaPistas = document.getElementById("boton-ayuda-pistas");
+    const contenidoAyudaPistas = document.getElementById("contenido-ayuda-pistas");
+
+    botonAyudaPistas.addEventListener("click", () => {
+        contenidoAyudaPistas.hidden = !contenidoAyudaPistas.hidden;
+    });
+</script>
+
+        <section class="contenido-interno">
+
+            <div class="introduccion-trofeos">
+                <h2>¿QUIÉN MERECE ENTRAR?</h2>
+                <p>
+                    Llegó el momento de reconocer a quienes se destacaron.
+                    Los jugadores que lograron ingresar a la sala de Trofeos,
+                    elegirán entre ellos quiénes entran una o dos personas. 
+                     Si no logran ponerse de acuerdo, irán a sorteo y el anfitrión elegirá,
+                     si entrarán dos o un jugador.
+                </p>
+            </div>
+
+            <!-- OPCIONES -->
+            <div class="opciones-trofeos">
+
+                <button class="opcion-trofeo" data-modo="dos">
+                    <span class="icono-opcion">👑</span>
+                    <h3>ELIGEN LOS JUGADORES</h3>
+                    <p>Dos personas</p>
+                    <small>El equipo ganador elige a sus dos representantes.</small>
+                </button>
+
+                <button class="opcion-trofeo" data-modo="una">
+                    <span class="icono-opcion">⭐</span>
+                    <h3>ELIGEN LOS JUGADORES</h3>
+                    <p>Una persona</p>
+                    <small>El equipo ganador elige a quien merece avanzar.</small>
+                </button>
+
+                <button class="opcion-trofeo" data-modo="azar">
+                    <span class="icono-opcion">🎲</span>
+                    <h3>SELECCIÓN AL AZAR</h3>
+                    <p>Que decida el destino</p>
+                    <small>Ingresá los nombres y dejá que la suerte elija.</small>
+                </button>
+
+            </div>
+
+            <!-- RESULTADO DE ELECCIÓN DEL EQUIPO -->
+            <div id="resultado-equipo" class="resultado-trofeo" hidden>
+                <span class="resultado-icono">🏆</span>
+                <h2 id="titulo-resultado"></h2>
+                <p id="texto-resultado"></p>
+                <button class="boton-secundario" id="volver-opciones">
+                    ELEGIR OTRA MODALIDAD
+                </button>
+            </div>
+
+            <!-- SORTEO -->
+            <div id="panel-azar" class="panel-azar" hidden>
+
+                <h2>EL DESTINO TIENE LA ÚLTIMA PALABRA</h2>
+
+                <p class="instruccion-azar">
+                    Escribí el nombre de cada participante.
+                    Colocá un nombre por línea.
+                </p>
+
+                <label for="nombres">PARTICIPANTES</label>
+
+                <textarea
+                    id="nombres"
+                    placeholder="Ejemplo:
+María
+Juan
+Pedro
+Ana"
+                    rows="7"></textarea>
+
+                <label for="cantidad-elegidos">
+                    ¿CUÁNTAS PERSONAS INGRESAN A LA SALA?
+                </label>
+
+                <select id="cantidad-elegidos">
+                    <option value="1">UNA PERSONA</option>
+                    <option value="2">DOS PERSONAS</option>
+                </select>
+
+                <button class="boton-sortear" id="boton-sortear">
+                    ✨ REALIZAR SORTEO ✨
+                </button>
+
+                <p id="mensaje-error" class="mensaje-error"></p>
+
+                <div id="resultado-azar" class="resultado-azar" hidden>
+                    <p>LOS ELEGIDOS SON...</p>
+                    <div id="nombres-elegidos"></div>
+                    <span class="felicitacion">¡BIENVENIDOS A LA SALA DE LOS TROFEOS!  NOTA: Los jugadores pueden elegir no revelar a nadie la pista, revelarla a todos, a algunos, o mentir sobre la misma. PISTA: la pista elegida por el anfitrión, siempre tiene que involucrar mínimo a tres personas, a partir de cinco jugadores a dos.</span>
+                    <button class="boton-secundario" id="nuevo-sorteo">
+                        REALIZAR OTRO SORTEO
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <a href="panel.html" class="boton-volver">
+            VOLVER AL INICIO
+        </a>
+
+        <footer class="pie">
+            UNA NOCHE · OCHO RONDAS · UN MILLONARIO
+        </footer>
+
+    </main>
+
+    <script src="js/salaTrofeos.js"></script>
+
+</body>
+</html>

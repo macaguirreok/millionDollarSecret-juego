@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Million Dollar Secret | Año Nuevo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="contenedor">
+
+        <header class="portada">
+            <h1>FELIZ 2026 ✨</h1>
+        </header>
+
+        <p class="subtitulo">MILLION DOLLAR SECRET</p>
+
+        <section class="rondas">
+
+            <a href="ronda1.html" class="ronda" data-ronda="1">
+                <span class="numero">01</span>
+                <span class="texto">RONDA 1</span>
+            </a>
+
+            <a href="rondas.html?ronda=2" class="ronda" data-ronda="2">
+                <span class="numero">02</span>
+                <span class="texto">RONDA 2</span>
+            </a>
+
+            <a href="ronda3.html?ronda=3" class="ronda" data-ronda="3">
+                <span class="numero">03</span>
+                <span class="texto">RONDA 3</span>
+            </a>
+
+            <a href="rondas.html?ronda=4" class="ronda" data-ronda="4">
+                <span class="numero">04</span>
+                <span class="texto">RONDA 4</span>
+            </a>
+
+            <a href="rondas.html?ronda=5" class="ronda" data-ronda="5">
+                <span class="numero">05</span>
+                <span class="texto">RONDA 5</span>
+            </a>
+
+            <a href="rondas.html?ronda=6" class="ronda" data-ronda="6">
+                <span class="numero">06</span>
+                <span class="texto">RONDA 6</span>
+            </a>
+
+            <a href="rondas.html?ronda=7" class="ronda" data-ronda="7">
+                <span class="numero">07</span>
+                <span class="texto">RONDA 7</span>
+            </a>
+
+            <a href="ronda8.html?ronda=8" class="ronda" data-ronda="8">
+                <span class="numero">08</span>
+                <span class="texto">RONDA FINAL</span>
+            </a>
+
+        </section>
+
+        <button class="boton-reiniciar-partida" id="boton-reiniciar">
+            ↻ REINICIAR PARTIDA
+        </button>
+
+        <footer class="pie">
+            UNA NOCHE · OCHO RONDAS · UN SECRETO
+        </footer>
+
+    </main>
+
+    <script src="progreso.js"></script>
+
+    <script>
+        document.getElementById("boton-reiniciar").addEventListener("click", () => {
+            const confirmar = confirm(
+                "¿Estás segura de que querés reiniciar la partida? Se desbloquearán las ocho rondas."
+            );
+
+            if (confirmar) {
+                reiniciarPartida();
+            }
+        });
+    </script>
+
+    <script src="js/progreso.js"></script>
+</body>
+</html>

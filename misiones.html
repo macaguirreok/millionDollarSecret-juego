@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Million Dollar Secret | Misiones</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <main class="contenedor pagina-interna">
+
+        <!-- ENCABEZADO -->
+        <header class="encabezado-interno">
+            <p class="etiqueta-misiones">MILLION DOLLAR SECRET</p>
+
+            <h1 id="titulo-ronda">RONDA 1</h1>
+
+            <p id="subtitulo-ronda">
+                EL SECRETO DEL MILLONARIO
+            </p>
+        </header>
+
+        <!-- AYUDA PARA EL ANFITRIÓN -->
+<section class="ayuda-anfitrion">
+
+    <button class="boton-ayuda" id="boton-ayuda" type="button">
+        ✨ ¿CÓMO CREAR UNA MISIÓN?
+    </button>
+
+    <div class="contenido-ayuda" id="contenido-ayuda" hidden>
+
+        <h3>ANFITRIÓN: ¿CÓMO CREAR UNA MISIÓN?</h3>
+
+        <p>
+            Las misiones son desafíos secretos que cada participante
+            deberá cumplir durante el juego sin despertar sospechas.
+        </p>
+
+        <p>Podés crear misiones que impliquen:</p>
+
+        <ul>
+            <li><strong>Decir una palabra:</strong> mencionar el nombre de un cantante.</li>
+            <li><strong>Mencionar elementos:</strong> decir dos frutas durante una conversación.</li>
+            <li><strong>Decir una frase:</strong> incorporar una oración inventada con determinadas condiciones.</li>
+            <li><strong>Realizar una acción:</strong> mover una copa de lugar sin llamar la atención.</li>
+            <li><strong>Interactuar:</strong> conseguir que otro participante diga una palabra específica.</li>
+        </ul>
+
+        <p>
+            ¡Usá tu creatividad! Lo importante es que sean divertidas,
+            posibles de cumplir y que el anfitrión pueda comprobar
+            si el participante logró su objetivo.
+        </p>
+
+    </div>
+</section>
+
+<script>
+    const botonAyuda = document.getElementById("boton-ayuda");
+    const contenidoAyuda = document.getElementById("contenido-ayuda");
+
+    botonAyuda.addEventListener("click", () => {
+        contenidoAyuda.hidden = !contenidoAyuda.hidden;
+    });
+</script>
+
+        <!-- CONTENIDO DE LA MISIÓN -->
+        <section class="contenido-interno contenido-misiones">
+
+            <div class="introduccion-mision">
+                <p id="introduccion-ronda"></p>
+            </div>
+
+            <!-- AQUÍ JAVASCRIPT INSERTARÁ LAS MISIONES -->
+            <div id="contenido-mision"></div>
+
+            <div class="aviso-misiones">
+                <span>✦</span>
+                <p>
+                    Recordá que las misiones secretas deben permanecer
+                    en secreto. Cada participante debe respetar las
+                    instrucciones de su ronda.
+                </p>
+                <span>✦</span>
+            </div>
+
+            <a href="../panel.html" class="boton-comenzar boton-volver-misiones">
+                VOLVER AL PANEL DEL JUEGO
+            </a>
+
+        </section>
+
+        <footer class="pie">
+            MILLION DOLLAR SECRET · CADA SECRETO TIENE UN PRECIO
+        </footer>
+
+    </main>
+
+    <script src="../js/misiones.js"></script>
+
+</body>
+</html>
