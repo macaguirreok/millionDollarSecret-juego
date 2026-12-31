@@ -65,7 +65,7 @@ El progreso de las rondas se almacena mediante `localStorage`, permitiendo conse
 2. Ingresar a la carpeta del proyecto:
 
    ```bash
-   cd million-dollar-secret
+   cd milliondollarsecret-juego
    ```
 
 3. Abrir `index.html` en el navegador o ejecutar el proyecto utilizando una extensión como Live Server.
